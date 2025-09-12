@@ -6,6 +6,7 @@ import {Fragment} from "react";
 import cn from "clsx";
 import CartButton from "@/components/CartButton";
 import useAuthStore from "@/store/auth.store";
+import {router} from "expo-router";
 
 export default function Index() {
 
@@ -25,6 +26,7 @@ export default function Index() {
                                 className={cn("offer-card", iSEven ? 'flex-row-reverse' : 'flex-row')}
                                 style={{backgroundColor: item.color}}
                                 android_ripple={{color: '#fffff22'}}
+                                onPress={()=>router.push(`/search?query=${item.title.split(' ')[0]}`)}
                             >
                                 {({pressed}) => (
                                     <Fragment>
