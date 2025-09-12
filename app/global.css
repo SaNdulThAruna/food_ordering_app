@@ -134,6 +134,6 @@
     }
 
     .small-bold {
-        @apply text-xs font-quicksand-bold;
+        @apply text-sm font-quicksand-bold;
     }
 }
